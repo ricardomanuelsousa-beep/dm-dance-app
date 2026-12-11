@@ -21,7 +21,7 @@
           "valor": 22.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 22.0
         },
         "janeiro": {
@@ -272,7 +272,7 @@
           "valor": 15.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 15.0
         },
         "janeiro": {
@@ -308,7 +308,7 @@
       "mes_entrada": "Setembro",
       "pin": "",
       "nome_completo": "Ana Isabel da Silva Teixeira",
-      "idade": 41,
+      "idade": 42,
       "data_nascimento": "10/12/1984",
       "morada": "CESAR"
     },
@@ -333,7 +333,7 @@
           "valor": 29.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 29.0
         },
         "janeiro": {
@@ -459,7 +459,7 @@
           "valor": 29.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 29.0
         },
         "janeiro": {
@@ -522,7 +522,7 @@
           "valor": 29.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 29.0
         },
         "janeiro": {
@@ -713,7 +713,7 @@
           "valor": 34.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 34.0
         },
         "janeiro": {
@@ -777,7 +777,7 @@
           "valor": 34.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 34.0
         },
         "janeiro": {
@@ -903,7 +903,7 @@
           "valor": 29.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 29.0
         },
         "janeiro": {
@@ -966,7 +966,7 @@
           "valor": 29.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 29.0
         },
         "janeiro": {
@@ -1029,7 +1029,7 @@
           "valor": 29.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 29.0
         },
         "janeiro": {
@@ -1093,7 +1093,7 @@
           "valor": 44.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 44.0
         },
         "janeiro": {
@@ -1140,9 +1140,7 @@
       "nome": "Bianca Barbosa",
       "aniversario": "22/05",
       "modalidades": [
-        "Babies",
-        "Ballet Primary",
-        "Contemporâneo 1"
+        "Ballet Primary"
       ],
       "pagamentos": {
         "setembro": {
@@ -1158,36 +1156,36 @@
           "valor": 52.0
         },
         "dezembro": {
-          "pago": false,
-          "valor": 52.0
+          "pago": true,
+          "valor": 22.0
         },
         "janeiro": {
           "pago": false,
-          "valor": 52.0
+          "valor": 22.0
         },
         "fevereiro": {
           "pago": false,
-          "valor": 52.0
+          "valor": 22.0
         },
         "marco": {
           "pago": false,
-          "valor": 52.0
+          "valor": 22.0
         },
         "abril": {
           "pago": false,
-          "valor": 52.0
+          "valor": 22.0
         },
         "maio": {
           "pago": false,
-          "valor": 52.0
+          "valor": 22.0
         },
         "junho": {
           "pago": false,
-          "valor": 52.0
+          "valor": 22.0
         },
         "julho": {
           "pago": false,
-          "valor": 52.0
+          "valor": 22.0
         }
       },
       "foto": "https://res.cloudinary.com/dk1mfxros/image/upload/v1788289441/alunos/aluno_4.png",
@@ -1205,9 +1203,7 @@
       "nome": "Bianca Barbosa",
       "aniversario": "22/05",
       "modalidades": [
-        "Babies",
-        "Ballet Primary",
-        "Contemporâneo 1"
+        "Ballet Primary"
       ],
       "pagamentos": {
         "setembro": {
@@ -1223,36 +1219,36 @@
           "valor": 52.0
         },
         "dezembro": {
-          "pago": false,
-          "valor": 52.0
+          "pago": true,
+          "valor": 22.0
         },
         "janeiro": {
           "pago": false,
-          "valor": 52.0
+          "valor": 22.0
         },
         "fevereiro": {
           "pago": false,
-          "valor": 52.0
+          "valor": 22.0
         },
         "marco": {
           "pago": false,
-          "valor": 52.0
+          "valor": 22.0
         },
         "abril": {
           "pago": false,
-          "valor": 52.0
+          "valor": 22.0
         },
         "maio": {
           "pago": false,
-          "valor": 52.0
+          "valor": 22.0
         },
         "junho": {
           "pago": false,
-          "valor": 52.0
+          "valor": 22.0
         },
         "julho": {
           "pago": false,
-          "valor": 52.0
+          "valor": 22.0
         }
       },
       "foto": "https://res.cloudinary.com/dk1mfxros/image/upload/v1788289441/alunos/aluno_4.png",
@@ -1414,7 +1410,7 @@
           "valor": 57.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 57.0
         },
         "janeiro": {
@@ -1475,7 +1471,7 @@
           "valor": 15.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 15.0
         },
         "janeiro": {
@@ -1727,7 +1723,7 @@
           "valor": 18.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 18.0
         },
         "janeiro": {
@@ -1763,7 +1759,7 @@
       "mes_entrada": "Setembro",
       "pin": "1234",
       "nome_completo": "Carolina Santos",
-      "idade": 9,
+      "idade": 10,
       "data_nascimento": "09/12/2016",
       "morada": "Rua Outeiro - MILHEIROS POIARES"
     }
@@ -2042,7 +2038,7 @@
           "valor": 20.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 20.0
         },
         "janeiro": {
@@ -2105,7 +2101,7 @@
           "valor": 15.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 15.0
         },
         "janeiro": {
@@ -2166,7 +2162,7 @@
           "valor": 29.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 29.0
         },
         "janeiro": {
@@ -2352,7 +2348,7 @@
           "valor": 29.0
         },
         "novembro": {
-          "pago": false,
+          "pago": true,
           "valor": 29.0
         },
         "dezembro": {
@@ -2420,7 +2416,7 @@
           "valor": 30.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 30.0
         },
         "janeiro": {
@@ -2456,7 +2452,7 @@
       "mes_entrada": "Setembro",
       "pin": "",
       "nome_completo": "Diana Lopes",
-      "idade": 19,
+      "idade": 20,
       "data_nascimento": "30/11/2006",
       "morada": "Rua Monte - CESAR"
     }
@@ -2581,7 +2577,7 @@
       "mes_entrada": "Setembro",
       "pin": "1234",
       "nome_completo": "Mara Paiva",
-      "idade": 10,
+      "idade": 11,
       "data_nascimento": "09/12/2015",
       "morada": "Largo Martires S. Sebastiao - CESAR"
     }
@@ -2609,7 +2605,7 @@
           "valor": 29.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 29.0
         },
         "janeiro": {
@@ -2673,7 +2669,7 @@
           "valor": 29.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 29.0
         },
         "janeiro": {
@@ -2736,7 +2732,7 @@
           "valor": 18.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 18.0
         },
         "janeiro": {
@@ -2792,12 +2788,12 @@
           "valor": 18.0
         },
         "outubro": {
-          "pago": false,
-          "valor": 0
+          "pago": true,
+          "valor": 18.0
         },
         "novembro": {
-          "pago": false,
-          "valor": 0
+          "pago": true,
+          "valor": 18.0
         },
         "dezembro": {
           "pago": false,
@@ -2863,7 +2859,7 @@
           "valor": 29.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 29.0
         },
         "janeiro": {
@@ -2990,7 +2986,7 @@
           "valor": 34.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 34.0
         },
         "janeiro": {
@@ -3053,7 +3049,7 @@
           "valor": 18.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 18.0
         },
         "janeiro": {
@@ -3116,7 +3112,7 @@
           "valor": 29.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 29.0
         },
         "janeiro": {
@@ -3179,7 +3175,7 @@
           "valor": 29.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 29.0
         },
         "janeiro": {
@@ -3238,7 +3234,7 @@
           "valor": 20.0
         },
         "novembro": {
-          "pago": false,
+          "pago": true,
           "valor": 20.0
         },
         "dezembro": {
@@ -3346,130 +3342,6 @@
       "morada": "R. Madalena Sotto - OLIVEIRA AZEMEIS"
     }
   ],
-  "913509212": [
-    {
-      "id": 129,
-      "nome": "Iara Nascimento",
-      "aniversario": "05/08",
-      "modalidades": [
-        "Pilates"
-      ],
-      "pagamentos": {
-        "setembro": {
-          "pago": true,
-          "valor": 20.0
-        },
-        "outubro": {
-          "pago": true,
-          "valor": 20.0
-        },
-        "novembro": {
-          "pago": false,
-          "valor": 20.0
-        },
-        "dezembro": {
-          "pago": false,
-          "valor": 20.0
-        },
-        "janeiro": {
-          "pago": false,
-          "valor": 20.0
-        },
-        "fevereiro": {
-          "pago": false,
-          "valor": 20.0
-        },
-        "marco": {
-          "pago": false,
-          "valor": 20.0
-        },
-        "abril": {
-          "pago": false,
-          "valor": 20.0
-        },
-        "maio": {
-          "pago": false,
-          "valor": 20.0
-        },
-        "junho": {
-          "pago": false,
-          "valor": 20.0
-        },
-        "julho": {
-          "pago": false,
-          "valor": 20.0
-        }
-      },
-      "foto": "https://res.cloudinary.com/dk1mfxros/image/upload/alunos/aluno_129.jpg",
-      "mes_entrada": "Setembro",
-      "pin": "",
-      "nome_completo": "Iara Patricia Gonçalves Nascimento",
-      "idade": 19,
-      "data_nascimento": "05/08/2007",
-      "morada": "ESCARIZ"
-    },
-    {
-      "id": 128,
-      "nome": "Sonia Gonçalves",
-      "aniversario": "02/12",
-      "modalidades": [
-        "Pilates"
-      ],
-      "pagamentos": {
-        "setembro": {
-          "pago": true,
-          "valor": 20.0
-        },
-        "outubro": {
-          "pago": true,
-          "valor": 20.0
-        },
-        "novembro": {
-          "pago": false,
-          "valor": 20.0
-        },
-        "dezembro": {
-          "pago": false,
-          "valor": 20.0
-        },
-        "janeiro": {
-          "pago": false,
-          "valor": 20.0
-        },
-        "fevereiro": {
-          "pago": false,
-          "valor": 20.0
-        },
-        "marco": {
-          "pago": false,
-          "valor": 20.0
-        },
-        "abril": {
-          "pago": false,
-          "valor": 20.0
-        },
-        "maio": {
-          "pago": false,
-          "valor": 20.0
-        },
-        "junho": {
-          "pago": false,
-          "valor": 20.0
-        },
-        "julho": {
-          "pago": false,
-          "valor": 20.0
-        }
-      },
-      "foto": "https://res.cloudinary.com/dk1mfxros/image/upload/alunos/aluno_128.jpg",
-      "mes_entrada": "Setembro",
-      "pin": "",
-      "nome_completo": "Sonia Gonçalves",
-      "idade": 41,
-      "data_nascimento": "02/12/1984",
-      "morada": "CALVARIA"
-    }
-  ],
   "912607205": [
     {
       "id": 56,
@@ -3492,7 +3364,7 @@
           "valor": 29.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 29.0
         },
         "janeiro": {
@@ -3745,7 +3617,7 @@
           "valor": 20.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 20.0
         },
         "janeiro": {
@@ -3808,7 +3680,7 @@
           "valor": 22.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 22.0
         },
         "janeiro": {
@@ -3871,7 +3743,7 @@
           "valor": 29.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 29.0
         },
         "janeiro": {
@@ -3932,7 +3804,7 @@
           "valor": 10.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 10.0
         },
         "janeiro": {
@@ -4184,7 +4056,7 @@
           "valor": 29.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 29.0
         },
         "janeiro": {
@@ -4249,7 +4121,7 @@
           "valor": 22.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 22.0
         },
         "janeiro": {
@@ -4281,7 +4153,7 @@
           "valor": 22.0
         }
       },
-      "foto": "https://res.cloudinary.com/dk1mfxros/image/upload/v1789828934/alunos/aluno_89.png",
+      "foto": "https://res.cloudinary.com/dk1mfxros/image/upload/alunos/aluno_89.jpg",
       "mes_entrada": "Setembro",
       "pin": "2721",
       "nome_completo": "José Manuel Ferreira Chichavel",
@@ -4313,7 +4185,7 @@
           "valor": 34.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 34.0
         },
         "janeiro": {
@@ -4377,7 +4249,7 @@
           "valor": 39.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 39.0
         },
         "janeiro": {
@@ -4416,69 +4288,6 @@
       "idade": 16,
       "data_nascimento": "27/02/2010",
       "morada": "R. Interior Mato D'Arca"
-    }
-  ],
-  "928032350": [
-    {
-      "id": 146,
-      "nome": "Kelly",
-      "aniversario": "14/04",
-      "modalidades": [
-        "Ballet Pré-Primary"
-      ],
-      "pagamentos": {
-        "setembro": {
-          "pago": true,
-          "valor": 22.0
-        },
-        "outubro": {
-          "pago": true,
-          "valor": 22.0
-        },
-        "novembro": {
-          "pago": true,
-          "valor": 22.0
-        },
-        "dezembro": {
-          "pago": false,
-          "valor": 22.0
-        },
-        "janeiro": {
-          "pago": false,
-          "valor": 22.0
-        },
-        "fevereiro": {
-          "pago": false,
-          "valor": 22.0
-        },
-        "marco": {
-          "pago": false,
-          "valor": 22.0
-        },
-        "abril": {
-          "pago": false,
-          "valor": 22.0
-        },
-        "maio": {
-          "pago": false,
-          "valor": 22.0
-        },
-        "junho": {
-          "pago": false,
-          "valor": 22.0
-        },
-        "julho": {
-          "pago": false,
-          "valor": 22.0
-        }
-      },
-      "foto": "https://res.cloudinary.com/dk1mfxros/image/upload/alunos/aluno_146.jpg",
-      "mes_entrada": "Outubro",
-      "pin": "",
-      "nome_completo": "Kelly Morgado Lopes",
-      "idade": 12,
-      "data_nascimento": "14/04/2014",
-      "morada": "R. do Emigrante - VALE"
     }
   ],
   "918500328": [
@@ -4754,7 +4563,7 @@
           "valor": 29.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 29.0
         },
         "janeiro": {
@@ -4817,7 +4626,7 @@
           "valor": 29.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 29.0
         },
         "janeiro": {
@@ -4880,7 +4689,7 @@
           "valor": 22.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 22.0
         },
         "janeiro": {
@@ -4943,7 +4752,7 @@
           "valor": 29.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 29.0
         },
         "janeiro": {
@@ -5006,7 +4815,7 @@
           "valor": 18.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 18.0
         },
         "janeiro": {
@@ -5133,7 +4942,7 @@
           "valor": 10.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 10.0
         },
         "janeiro": {
@@ -5194,7 +5003,7 @@
           "valor": 29.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 29.0
         },
         "janeiro": {
@@ -5255,7 +5064,7 @@
           "valor": 18.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 18.0
         },
         "janeiro": {
@@ -5320,7 +5129,7 @@
           "valor": 65.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 65.0
         },
         "janeiro": {
@@ -5383,7 +5192,7 @@
           "valor": 29.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 29.0
         },
         "janeiro": {
@@ -5446,7 +5255,7 @@
           "valor": 29.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 29.0
         },
         "janeiro": {
@@ -5573,7 +5382,7 @@
           "valor": 29.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 29.0
         },
         "janeiro": {
@@ -5636,7 +5445,7 @@
           "valor": 18.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 18.0
         },
         "janeiro": {
@@ -5672,7 +5481,7 @@
       "mes_entrada": "Outubro",
       "pin": "",
       "nome_completo": "Luana Moniz Almeida Moreira",
-      "idade": 7,
+      "idade": 8,
       "data_nascimento": "28/11/2018",
       "morada": "R. Antonio Jose Paiva Sousa - ROMARIZ"
     }
@@ -5691,7 +5500,7 @@
           "valor": 29.0
         },
         "outubro": {
-          "pago": false,
+          "pago": true,
           "valor": 29.0
         },
         "novembro": {
@@ -5754,7 +5563,7 @@
           "valor": 29.0
         },
         "outubro": {
-          "pago": false,
+          "pago": true,
           "valor": 29.0
         },
         "novembro": {
@@ -5891,7 +5700,7 @@
           "valor": 65.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 65.0
         },
         "janeiro": {
@@ -6018,7 +5827,7 @@
           "valor": 30.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 30.0
         },
         "janeiro": {
@@ -6082,7 +5891,7 @@
           "valor": 39.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 39.0
         },
         "janeiro": {
@@ -6145,7 +5954,7 @@
           "valor": 29.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 29.0
         },
         "janeiro": {
@@ -6334,7 +6143,7 @@
           "valor": 29.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 29.0
         },
         "janeiro": {
@@ -6370,7 +6179,7 @@
       "mes_entrada": "Setembro",
       "pin": "1234",
       "nome_completo": "Maria Joao Bastos",
-      "idade": 6,
+      "idade": 7,
       "data_nascimento": "26/11/2019",
       "morada": "Tv Alto Miroes - CESAR"
     }
@@ -6389,7 +6198,7 @@
           "valor": 22.0
         },
         "outubro": {
-          "pago": false,
+          "pago": true,
           "valor": 22.0
         },
         "novembro": {
@@ -6452,7 +6261,7 @@
           "valor": 22.0
         },
         "outubro": {
-          "pago": false,
+          "pago": true,
           "valor": 22.0
         },
         "novembro": {
@@ -6499,6 +6308,132 @@
       "idade": 5,
       "data_nascimento": "14/01/2021",
       "morada": "R. Conselheiro Dr Albino - FAJOES"
+    }
+  ],
+  "916448446": [
+    {
+      "id": 151,
+      "nome": "Maria J. Costa",
+      "aniversario": "14/07",
+      "modalidades": [
+        "Contemporâneo 2"
+      ],
+      "pagamentos": {
+        "setembro": {
+          "pago": true,
+          "valor": 20.0
+        },
+        "outubro": {
+          "pago": true,
+          "valor": 20.0
+        },
+        "novembro": {
+          "pago": true,
+          "valor": 20.0
+        },
+        "dezembro": {
+          "pago": false,
+          "valor": 20.0
+        },
+        "janeiro": {
+          "pago": false,
+          "valor": 20.0
+        },
+        "fevereiro": {
+          "pago": false,
+          "valor": 20.0
+        },
+        "marco": {
+          "pago": false,
+          "valor": 20.0
+        },
+        "abril": {
+          "pago": false,
+          "valor": 20.0
+        },
+        "maio": {
+          "pago": false,
+          "valor": 20.0
+        },
+        "junho": {
+          "pago": false,
+          "valor": 20.0
+        },
+        "julho": {
+          "pago": false,
+          "valor": 20.0
+        }
+      },
+      "foto": "https://res.cloudinary.com/dk1mfxros/image/upload/alunos/aluno_151.jpg",
+      "mes_entrada": "Novembro",
+      "pin": "",
+      "nome_completo": "Maria João Pinho Costa",
+      "idade": 12,
+      "data_nascimento": "14/07/2014",
+      "morada": "R. Boavista, 701 - FAJOES"
+    }
+  ],
+  "917886920": [
+    {
+      "id": 151,
+      "nome": "Maria J. Costa",
+      "aniversario": "14/07",
+      "modalidades": [
+        "Contemporâneo 2"
+      ],
+      "pagamentos": {
+        "setembro": {
+          "pago": true,
+          "valor": 20.0
+        },
+        "outubro": {
+          "pago": true,
+          "valor": 20.0
+        },
+        "novembro": {
+          "pago": true,
+          "valor": 20.0
+        },
+        "dezembro": {
+          "pago": false,
+          "valor": 20.0
+        },
+        "janeiro": {
+          "pago": false,
+          "valor": 20.0
+        },
+        "fevereiro": {
+          "pago": false,
+          "valor": 20.0
+        },
+        "marco": {
+          "pago": false,
+          "valor": 20.0
+        },
+        "abril": {
+          "pago": false,
+          "valor": 20.0
+        },
+        "maio": {
+          "pago": false,
+          "valor": 20.0
+        },
+        "junho": {
+          "pago": false,
+          "valor": 20.0
+        },
+        "julho": {
+          "pago": false,
+          "valor": 20.0
+        }
+      },
+      "foto": "https://res.cloudinary.com/dk1mfxros/image/upload/alunos/aluno_151.jpg",
+      "mes_entrada": "Novembro",
+      "pin": "",
+      "nome_completo": "Maria João Pinho Costa",
+      "idade": 12,
+      "data_nascimento": "14/07/2014",
+      "morada": "R. Boavista, 701 - FAJOES"
     }
   ],
   "935846701": [
@@ -6650,7 +6585,7 @@
           "valor": 39.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 39.0
         },
         "janeiro": {
@@ -6714,7 +6649,7 @@
           "valor": 39.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 39.0
         },
         "janeiro": {
@@ -6841,7 +6776,7 @@
           "valor": 29.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 29.0
         },
         "janeiro": {
@@ -6902,7 +6837,7 @@
           "valor": 15.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 15.0
         },
         "janeiro": {
@@ -7093,7 +7028,7 @@
           "valor": 29.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 29.0
         },
         "janeiro": {
@@ -7156,7 +7091,7 @@
           "valor": 20.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 20.0
         },
         "janeiro": {
@@ -7219,7 +7154,7 @@
           "valor": 29.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 29.0
         },
         "janeiro": {
@@ -7348,7 +7283,7 @@
           "valor": 57.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 57.0
         },
         "janeiro": {
@@ -7601,7 +7536,7 @@
           "valor": 39.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 39.0
         },
         "janeiro": {
@@ -7854,7 +7789,7 @@
           "valor": 39.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 39.0
         },
         "janeiro": {
@@ -7895,132 +7830,6 @@
       "morada": "FAJOES"
     }
   ],
-  "913662954": [
-    {
-      "id": 78,
-      "nome": "Rihanna",
-      "aniversario": "03/11",
-      "modalidades": [
-        "Major"
-      ],
-      "pagamentos": {
-        "setembro": {
-          "pago": true,
-          "valor": 29.0
-        },
-        "outubro": {
-          "pago": true,
-          "valor": 29.0
-        },
-        "novembro": {
-          "pago": true,
-          "valor": 29.0
-        },
-        "dezembro": {
-          "pago": false,
-          "valor": 29.0
-        },
-        "janeiro": {
-          "pago": false,
-          "valor": 29.0
-        },
-        "fevereiro": {
-          "pago": false,
-          "valor": 29.0
-        },
-        "marco": {
-          "pago": false,
-          "valor": 29.0
-        },
-        "abril": {
-          "pago": false,
-          "valor": 29.0
-        },
-        "maio": {
-          "pago": false,
-          "valor": 29.0
-        },
-        "junho": {
-          "pago": false,
-          "valor": 29.0
-        },
-        "julho": {
-          "pago": false,
-          "valor": 29.0
-        }
-      },
-      "foto": "https://res.cloudinary.com/dk1mfxros/image/upload/alunos/aluno_78.jpg",
-      "mes_entrada": "Setembro",
-      "pin": "1234",
-      "nome_completo": "Rihanna Maria Pinto Almeida",
-      "idade": 16,
-      "data_nascimento": "03/11/2010",
-      "morada": "R.Manuel Pinho Jr. - ESCARIZ"
-    }
-  ],
-  "922282521": [
-    {
-      "id": 78,
-      "nome": "Rihanna",
-      "aniversario": "03/11",
-      "modalidades": [
-        "Major"
-      ],
-      "pagamentos": {
-        "setembro": {
-          "pago": true,
-          "valor": 29.0
-        },
-        "outubro": {
-          "pago": true,
-          "valor": 29.0
-        },
-        "novembro": {
-          "pago": true,
-          "valor": 29.0
-        },
-        "dezembro": {
-          "pago": false,
-          "valor": 29.0
-        },
-        "janeiro": {
-          "pago": false,
-          "valor": 29.0
-        },
-        "fevereiro": {
-          "pago": false,
-          "valor": 29.0
-        },
-        "marco": {
-          "pago": false,
-          "valor": 29.0
-        },
-        "abril": {
-          "pago": false,
-          "valor": 29.0
-        },
-        "maio": {
-          "pago": false,
-          "valor": 29.0
-        },
-        "junho": {
-          "pago": false,
-          "valor": 29.0
-        },
-        "julho": {
-          "pago": false,
-          "valor": 29.0
-        }
-      },
-      "foto": "https://res.cloudinary.com/dk1mfxros/image/upload/alunos/aluno_78.jpg",
-      "mes_entrada": "Setembro",
-      "pin": "1234",
-      "nome_completo": "Rihanna Maria Pinto Almeida",
-      "idade": 16,
-      "data_nascimento": "03/11/2010",
-      "morada": "R.Manuel Pinho Jr. - ESCARIZ"
-    }
-  ],
   "916238556": [
     {
       "id": 137,
@@ -8043,7 +7852,7 @@
           "valor": 29.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 29.0
         },
         "janeiro": {
@@ -8106,7 +7915,7 @@
           "valor": 29.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 29.0
         },
         "janeiro": {
@@ -8169,7 +7978,7 @@
           "valor": 29.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 29.0
         },
         "janeiro": {
@@ -8233,7 +8042,7 @@
           "valor": 39.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 39.0
         },
         "janeiro": {
@@ -8427,7 +8236,7 @@
           "valor": 34.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 34.0
         },
         "janeiro": {
@@ -8490,7 +8299,7 @@
           "valor": 29.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 29.0
         },
         "janeiro": {
@@ -8553,7 +8362,7 @@
           "valor": 29.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 29.0
         },
         "janeiro": {
@@ -8779,7 +8588,7 @@
       "mes_entrada": "Outubro",
       "pin": "",
       "nome_completo": "Vitoria Lima e Santos",
-      "idade": 9,
+      "idade": 10,
       "data_nascimento": "30/11/2016",
       "morada": "R. Padre Joaquim Vieira Cavadas - CESAR"
     }
@@ -8806,7 +8615,7 @@
           "valor": 29.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 29.0
         },
         "janeiro": {
@@ -8869,7 +8678,7 @@
           "valor": 29.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 29.0
         },
         "janeiro": {
