@@ -147,7 +147,7 @@
           "valor": 20.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 20.0
         },
         "janeiro": {
@@ -396,7 +396,7 @@
           "valor": 29.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 29.0
         },
         "janeiro": {
@@ -649,7 +649,7 @@
           "valor": 20.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 20.0
         },
         "janeiro": {
@@ -833,43 +833,43 @@
         },
         "outubro": {
           "pago": true,
-          "valor": 18.0
+          "valor": 29.0
         },
         "novembro": {
-          "pago": false,
-          "valor": 18.0
+          "pago": true,
+          "valor": 29.0
         },
         "dezembro": {
           "pago": false,
-          "valor": 18.0
+          "valor": 29.0
         },
         "janeiro": {
           "pago": false,
-          "valor": 18.0
+          "valor": 29.0
         },
         "fevereiro": {
           "pago": false,
-          "valor": 18.0
+          "valor": 29.0
         },
         "marco": {
           "pago": false,
-          "valor": 18.0
+          "valor": 29.0
         },
         "abril": {
           "pago": false,
-          "valor": 18.0
+          "valor": 29.0
         },
         "maio": {
           "pago": false,
-          "valor": 18.0
+          "valor": 29.0
         },
         "junho": {
           "pago": false,
-          "valor": 18.0
+          "valor": 29.0
         },
         "julho": {
           "pago": false,
-          "valor": 18.0
+          "valor": 29.0
         }
       },
       "foto": "https://res.cloudinary.com/dk1mfxros/image/upload/alunos/aluno_10.jpg",
@@ -939,7 +939,7 @@
       "mes_entrada": "Setembro",
       "pin": "1234",
       "nome_completo": "Beatriz Luginger Leite",
-      "idade": 11,
+      "idade": 12,
       "data_nascimento": "20/12/2014",
       "morada": "Rua Condor - FAJOES"
     }
@@ -1274,11 +1274,11 @@
           "valor": 29.0
         },
         "outubro": {
-          "pago": false,
+          "pago": true,
           "valor": 29.0
         },
         "novembro": {
-          "pago": false,
+          "pago": true,
           "valor": 29.0
         },
         "dezembro": {
@@ -1530,11 +1530,11 @@
           "valor": 29.0
         },
         "novembro": {
-          "pago": false,
+          "pago": true,
           "valor": 29.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 29.0
         },
         "janeiro": {
@@ -1787,7 +1787,7 @@
           "valor": 39.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 39.0
         },
         "janeiro": {
@@ -1887,7 +1887,7 @@
       "mes_entrada": "Setembro",
       "pin": "1234",
       "nome_completo": "Clara Correia",
-      "idade": 8,
+      "idade": 9,
       "data_nascimento": "23/12/2017",
       "morada": "Tv 30 Agosto - FAJOES"
     }
@@ -1914,7 +1914,7 @@
           "valor": 30.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 30.0
         },
         "janeiro": {
@@ -1975,7 +1975,7 @@
           "valor": 22.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 22.0
         },
         "janeiro": {
@@ -2221,11 +2221,11 @@
           "valor": 15.0
         },
         "novembro": {
-          "pago": false,
+          "pago": true,
           "valor": 15.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 15.0
         },
         "janeiro": {
@@ -2284,11 +2284,11 @@
           "valor": 15.0
         },
         "novembro": {
-          "pago": false,
+          "pago": true,
           "valor": 15.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 15.0
         },
         "janeiro": {
@@ -2352,7 +2352,7 @@
           "valor": 29.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 29.0
         },
         "janeiro": {
@@ -2476,7 +2476,7 @@
           "valor": 24.0
         },
         "novembro": {
-          "pago": false,
+          "pago": true,
           "valor": 24.0
         },
         "dezembro": {
@@ -2516,7 +2516,7 @@
       "mes_entrada": "Setembro",
       "pin": "",
       "nome_completo": "Diana Paiva",
-      "idade": 14,
+      "idade": 15,
       "data_nascimento": "19/12/2011",
       "morada": "Largo Martires Sao Sebastiao - CESAR"
     },
@@ -2537,7 +2537,7 @@
           "valor": 24.0
         },
         "novembro": {
-          "pago": false,
+          "pago": true,
           "valor": 24.0
         },
         "dezembro": {
@@ -2705,7 +2705,7 @@
       "mes_entrada": "Setembro",
       "pin": "1234",
       "nome_completo": "Eduarda Ribeiro Barros",
-      "idade": 11,
+      "idade": 12,
       "data_nascimento": "12/12/2014",
       "morada": "NOGUEIRA DO CRAVO"
     }
@@ -3238,7 +3238,7 @@
           "valor": 20.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 20.0
         },
         "janeiro": {
@@ -3486,11 +3486,11 @@
           "valor": 29.0
         },
         "novembro": {
-          "pago": false,
+          "pago": true,
           "valor": 29.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 29.0
         },
         "janeiro": {
@@ -3549,11 +3549,11 @@
           "valor": 29.0
         },
         "novembro": {
-          "pago": false,
+          "pago": true,
           "valor": 29.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 29.0
         },
         "janeiro": {
@@ -3867,7 +3867,7 @@
           "valor": 22.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 22.0
         },
         "janeiro": {
@@ -3930,7 +3930,7 @@
           "valor": 22.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 22.0
         },
         "janeiro": {
@@ -4312,7 +4312,7 @@
           "valor": 26.5
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 26.5
         },
         "janeiro": {
@@ -4373,7 +4373,7 @@
           "valor": 26.5
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 26.5
         },
         "janeiro": {
@@ -4500,7 +4500,7 @@
           "valor": 30.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 30.0
         },
         "janeiro": {
@@ -5635,7 +5635,7 @@
           "valor": 39.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 39.0
         },
         "janeiro": {
@@ -5763,7 +5763,7 @@
           "valor": 29.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 29.0
         },
         "janeiro": {
@@ -6017,7 +6017,7 @@
           "valor": 15.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 15.0
         },
         "janeiro": {
@@ -6080,11 +6080,11 @@
           "valor": 29.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 29.0
         },
         "janeiro": {
-          "pago": false,
+          "pago": true,
           "valor": 29.0
         },
         "fevereiro": {
@@ -6202,7 +6202,7 @@
           "valor": 22.0
         },
         "novembro": {
-          "pago": false,
+          "pago": true,
           "valor": 22.0
         },
         "dezembro": {
@@ -6265,7 +6265,7 @@
           "valor": 22.0
         },
         "novembro": {
-          "pago": false,
+          "pago": true,
           "valor": 22.0
         },
         "dezembro": {
@@ -6709,11 +6709,11 @@
           "valor": 39.0
         },
         "novembro": {
-          "pago": false,
+          "pago": true,
           "valor": 39.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 39.0
         },
         "janeiro": {
@@ -6901,7 +6901,7 @@
           "valor": 39.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 39.0
         },
         "janeiro": {
@@ -6965,7 +6965,7 @@
           "valor": 39.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 39.0
         },
         "janeiro": {
@@ -7346,7 +7346,7 @@
           "valor": 29.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 29.0
         },
         "janeiro": {
@@ -7409,7 +7409,7 @@
           "valor": 26.5
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 26.5
         },
         "janeiro": {
@@ -7599,7 +7599,7 @@
           "valor": 29.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 29.0
         },
         "janeiro": {
@@ -7662,7 +7662,7 @@
           "valor": 29.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 29.0
         },
         "janeiro": {
@@ -7703,69 +7703,6 @@
       "morada": "Tv Moutas - FAJOES"
     }
   ],
-  "928620656": [
-    {
-      "id": 131,
-      "nome": "Ohanna",
-      "aniversario": "28/10",
-      "modalidades": [
-        "Ballet Pré-Primary"
-      ],
-      "pagamentos": {
-        "setembro": {
-          "pago": true,
-          "valor": 22.0
-        },
-        "outubro": {
-          "pago": false,
-          "valor": 22.0
-        },
-        "novembro": {
-          "pago": false,
-          "valor": 22.0
-        },
-        "dezembro": {
-          "pago": false,
-          "valor": 22.0
-        },
-        "janeiro": {
-          "pago": false,
-          "valor": 22.0
-        },
-        "fevereiro": {
-          "pago": false,
-          "valor": 22.0
-        },
-        "marco": {
-          "pago": false,
-          "valor": 22.0
-        },
-        "abril": {
-          "pago": false,
-          "valor": 22.0
-        },
-        "maio": {
-          "pago": false,
-          "valor": 22.0
-        },
-        "junho": {
-          "pago": false,
-          "valor": 22.0
-        },
-        "julho": {
-          "pago": false,
-          "valor": 22.0
-        }
-      },
-      "foto": "https://res.cloudinary.com/dk1mfxros/image/upload/alunos/aluno_131.jpg",
-      "mes_entrada": "Setembro",
-      "pin": "",
-      "nome_completo": "Ohanna Fernandes Silva",
-      "idade": 4,
-      "data_nascimento": "28/10/2022",
-      "morada": "FAJOES"
-    }
-  ],
   "924888476": [
     {
       "id": 21,
@@ -7793,7 +7730,7 @@
           "valor": 39.0
         },
         "janeiro": {
-          "pago": false,
+          "pago": true,
           "valor": 39.0
         },
         "fevereiro": {
@@ -8014,7 +7951,7 @@
       "mes_entrada": "Setembro",
       "pin": "",
       "nome_completo": "Rita Brandao Oliveira",
-      "idade": 8,
+      "idade": 9,
       "data_nascimento": "19/12/2017",
       "morada": "Rua Mato de Arca - CESAR"
     }
@@ -8425,7 +8362,7 @@
           "valor": 18.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 18.0
         },
         "janeiro": {
@@ -8489,7 +8426,7 @@
           "valor": 39.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 39.0
         },
         "janeiro": {
@@ -8552,7 +8489,7 @@
           "valor": 29.0
         },
         "dezembro": {
-          "pago": false,
+          "pago": true,
           "valor": 29.0
         },
         "janeiro": {
@@ -8651,7 +8588,7 @@
       "mes_entrada": "Setembro",
       "pin": "1234",
       "nome_completo": "Vitoria Rodrigues",
-      "idade": 7,
+      "idade": 8,
       "data_nascimento": "19/12/2018",
       "morada": "Rua Figueiredo - ESCARIZ"
     }
